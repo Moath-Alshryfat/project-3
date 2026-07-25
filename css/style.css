@@ -1,0 +1,172 @@
+.para-1{
+    font-weight: bolder;
+    font-size: larger;
+    width: 500px;
+    color: white;
+}
+.para-2{
+    width: 570px;
+    color: rgb(236, 220, 220);
+        opacity: 0.7;
+
+}
+.img-head{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    color: rgb(229, 238, 245);
+    margin-bottom: 0;
+    font-size: small;
+    position: relative;
+}
+.dot{
+    position: absolute;
+    right: 100px;
+        opacity: 0.4;
+
+}
+.img{
+    width: 35px;
+    border-radius: 80px;
+    height: 35px;
+    margin-top: 20px;
+}
+.box-1{
+    border: 0.1pc solid black;
+background-color: hsl(263, 55%, 52%);
+width: 600px;
+border-radius: 10px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.para-3{
+     font-weight: bolder;
+    font-size: larger;
+    width: 200px;
+    color: rgb(252, 234, 234);
+}
+.para-4{
+    width: 230px;
+    color: rgb(234, 222, 222);
+        opacity: 0.7;
+
+}
+.box-2{
+     border: 0.1pc solid black;
+background-color: hsl(224, 10%, 45%);
+width: 300px;
+border-radius: 10px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.para-31{
+     font-weight: bolder;
+    font-size: larger;
+    width: 200px;
+    color: rgb(56, 50, 50);
+}
+.para-32{
+     width: 260px;
+    color: rgb(46, 40, 40);
+        opacity: 0.7;
+
+
+}
+.box-3{
+     border: 0.1pc solid black;
+background-color: white;
+width: 300px;
+border-radius: 10px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.img-head-1{
+     display: flex;
+    flex-direction: row;
+    gap: 20px;
+    color: rgb(15, 18, 20);
+    margin-bottom: 0;
+    font-size: small;
+}
+.para-41{
+    font-weight: bolder;
+    font-size: larger;
+    width: 500px;
+    color: white;
+}
+.para-42{
+     width: 570px;
+    color: rgb(236, 220, 220);
+        opacity: 0.7;
+
+}
+.box-4{
+      border: 0.1pc solid black;
+background-color:  hsl(219, 29%, 14%);
+width: 600px;
+border-radius: 10px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.img-head-4{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    color: rgb(229, 238, 245);
+    margin-bottom: 0;
+    margin-right: 350px;
+    font-size: small;
+}
+.box-1-2{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+  
+}
+.box-3-4{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+
+}
+.boxes-4{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.para-51{
+     font-weight: bolder;
+    font-size: larger;
+    width: 200px;
+    color: rgb(56, 50, 50);
+
+}
+.para-52{
+    width: 260px;
+    color: rgb(46, 40, 40);
+    opacity: 0.7;
+}
+.box-5{
+      border: 0.1pc solid black;
+background-color: white;
+width: 300px;
+height: 600px;
+border-radius: 10px;
+display: flex;
+flex-direction: column;
+align-items: center;
+
+}
+body{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    background-color: rgb(235, 239, 242);
+    margin-top: 150px;
+    margin-left: 130px;
+}
